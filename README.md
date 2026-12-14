@@ -7,6 +7,7 @@ This is likely to become a more substantive site to find information about the u
   - Français
 - [Reports](./reports)
 - [Roadmap](./roadmap.md)
+- [Why uPortal 6 Removes Portlet Support](./portlet-removal.md)
 - [uPortal Steering Committee meetings](./governance/meetings)
 - [Web Components](./web-components.md)
 
